@@ -20,6 +20,8 @@ stages:
       enableMicrobuild: true
       enablePublishBuildArtifacts: true
       enablePublishTestResults: true
+      # The xUnit v3 runner writes both xUnit XML and TRX results; publish only TRX to avoid duplicate test runs.
+      testResultsFormat: vstest
       enablePublishBuildAssets: true
       enablePublishUsingPipelines: true
       enableSourceBuild: true
