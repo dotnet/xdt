@@ -10,7 +10,10 @@
     <DotNetFinalVersionKind></DotNetFinalVersionKind>
 
     <!-- Arcade features -->
-    <UseVSTestRunner>true</UseVSTestRunner>
+    <TestRunnerName>XUnitV3</TestRunnerName>
+    <UseMicrosoftTestingPlatformRunner>true</UseMicrosoftTestingPlatformRunner>
+    <!-- Microsoft.NET.Test.Sdk is VSTest-only and not needed with Microsoft.Testing.Platform. -->
+    <ExcludeMicrosoftNetTestSdk>true</ExcludeMicrosoftNetTestSdk>
   </PropertyGroup>
 
 </Project>
